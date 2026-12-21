@@ -6,7 +6,13 @@ HPPT 是一个给 AI 智能体使用的演示文稿创作技能，技能名为 `
 
 **先决定观众需要看懂什么，再选择表达方式。** 经营复盘可以用瀑布图解释利润变化，技术分享可以用动态 SVG 展示信息流，课堂可以先提问、再点击揭晓答案。六套范例提供参考，不限制智能体原创布局、图形或动效。
 
-![六套范例的实际页面：产品发布、经营复盘、技术分享、品牌提案、自然课堂与公共服务](docs/gallery.jpg)
+![六套范例的实际页面：产品发布、经营复盘、技术分享、品牌提案、自然课堂与公共服务](docs/motion.gif)
+
+[高清封面总览](docs/gallery.jpg) · [下载六套演示 HTML](https://github.com/kevinluosl/HPPT/releases/download/v1.1.0/HPPT-Motion.zip)
+
+## Motion 展演版
+
+解压技能后直接打开 `examples/` 下的 `audio.html`、`finance.html`、`neural.html`、`tea.html`、`reef.html` 或 `demo.html`。每份可单独离线播放。推荐在支持 WebGL 的浏览器中体验；开启“减少动态效果”时部分动画会静止。音箱为概念示意，调整声场只改变画面，不会播放声音。
 
 ## 快速开始
 
@@ -46,14 +52,14 @@ node html-ppt/scripts/build.cjs html-ppt/examples/quick.json preview/quick.html
 
 | 场景 | 源文件 | 页数 | 重点看什么 |
 |---|---|---:|---|
-| 产品发布 | [audio.json](html-ppt/examples/audio.json) | 5 | 粒子声波、工业设计摄影与声源图解 |
+| 产品发布 | [audio.json](html-ppt/examples/audio.json) | 5 | 三维音箱、可调声场、SVG 共振波 |
 | 经营复盘 | [finance.json](html-ppt/examples/finance.json) | 5 | 用模拟数据展示利润归因与试点测算 |
-| 技术分享 | [neural.json](html-ppt/examples/neural.json) | 5 | 双螺旋粒子、网络结构与检索流程 |
-| 品牌提案 | [tea.json](html-ppt/examples/tea.json) | 4 | 中文竖排、纸张配色与原创矢量纹样 |
-| 自然课堂 | [reef.json](html-ppt/examples/reef.json) | 5 | 微距观察、循环图和点击揭晓答案 |
-| 公共服务 | [demo.json](html-ppt/examples/demo.json) | 12 | 目录跳转、系统架构与统计图表 |
+| 技术分享 | [neural.json](html-ppt/examples/neural.json) | 5 | 向量星系聚合、逐层点亮神经网络 |
+| 品牌提案 | [tea.json](html-ppt/examples/tea.json) | 4 | 水墨远山、河流描线、封签与茶叶纹样 |
+| 自然课堂 | [reef.json](html-ppt/examples/reef.json) | 5 | 沉浸海底、气泡上浮、互动问答 |
+| 公共服务 | [demo.json](html-ppt/examples/demo.json) | 12 | 立体书城、路线动画、分步讲解与统计图表 |
 
-![声波传播、神经网络、茶叶纹样、珊瑚礁、课堂问答与统计图表](docs/visuals.jpg)
+![声波传播、神经网络、茶叶纹样、珊瑚礁、瀑布图与服务架构](docs/visuals.jpg)
 
 ## 哪些可以直接用，哪些需要定制？
 

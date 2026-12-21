@@ -7,7 +7,7 @@ assert(VIEWS[ratio],'未知比例 '+ratio);require('./single.cjs')(html);for(con
 const session='htmlppt'+process.pid;const ab=(...args)=>execFileSync('agent-browser',['--session',session,'--allow-file-access',...args],{encoding:'utf8',timeout:45000,maxBuffer:4194304}).trim();const act=(...args)=>{const x=ab(...args);ab('snapshot');return x};const ev=s=>JSON.parse(act('eval',s));
 async function inspect(){
  const [aw,ah]=(document.body.dataset.ratio||'16:9').split(':').map(Number),AR=aw/ah;
- await document.fonts.ready;const warnings=new Set();
+ await document.fonts.ready;await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));const warnings=new Set();
  let errors=[],slides=Array.from(document.querySelectorAll('.slide')),start=deck.page;
  const style=document.createElement('style');style.textContent='*{transition:none!important;animation:none!important}';document.head.append(style);
  await Promise.all([...document.images].map(im=>im.decode().catch(()=>errors.push('图片无法解码'))));

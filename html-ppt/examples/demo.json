@@ -5,7 +5,7 @@
     {
       "id": "start",
       "type": "cover",
-      "scene": "cover",
+      "scene": "bookcity",
       "lead": "一份从读者需求出发的社区阅读服务提案"
     },
     {
@@ -320,5 +320,6 @@
       "scene": "tunnel"
     }
   ],
-  "ratio": "16:9"
+  "ratio": "16:9",
+  "exhibit": "demo"
 }
